@@ -51,3 +51,72 @@
 2026-03-30 16:14:09,485: Key a pressed
 2026-03-30 16:14:11,136: Special key Key.ctrl pressed
 2026-03-30 16:14:11,536: Key c pressed
+
+────────────────────────────────────────────────────────────────────────
+  SESSION START : 2026-03-30 20:01:25
+  System        : Kali GNU/Linux 2026.1 (x86_64)
+  Hostname      : chiv4g
+  User          : chiv4g
+────────────────────────────────────────────────────────────────────────
+
+
+[20:01:29]  ▸ keylogger - Antigravity - keylogger.py
+
+[20:01:42]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+hellohello [TAB]
+[20:01:56]  ▸ root@chiv4g: /dev/input/by-path
+testetstetste 
+[TAB]
+[20:02:09]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB]
+[20:02:09]  ▸ root@chiv4g: /dev/input/by-path
+[TAB][TAB]
+[20:02:11]  ▸ chiv4g@chiv4g: ~
+ test 
+[TAB]
+[20:02:14]  ▸ root@chiv4g: /dev/input/by-path
+[TAB][TAB]
+[20:02:19]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB][TAB]
+[20:02:22]  ▸ chiv4g@chiv4g: ~
+[BKSP]hehehe
+[TAB]
+[20:02:29]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB][TAB][TAB]
+[20:02:31]  ▸ Play Chess Online Against the Computer - Chess.com - Brave
+hehehe,com
+[TAB]
+[20:02:45]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB]
+[20:02:50]  ▸ New Tab - Brave
+f[BKSsignin fpr[BKSPorm 
+
+[20:03:04]  ▸ Tailwind CSS Sign-in and Registration - Official Tailwind UI Components - Brave
+testavery secure password 
+[TAB]
+[20:03:22]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB]
+[20:03:22]  ▸ Tailwind CSS Sign-in and Registration - Official Tailwind UI Components - Brave
+[TAB]
+[20:03:23]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB]
+[20:03:24]  ▸ Tailwind CSS Sign-in and Registration - Official Tailwind UI Components - Brave
+7
+[BKSP]àgmail,com[TAB]
+[20:03:34]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB]
+[20:03:34]  ▸ Tailwind CSS Sign-in and Registration - Official Tailwind UI Components - Brave
+[TAB]
+[20:03:37]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+[TAB]
+[20:03:38]  ▸ Tailwind CSS Sign-in and Registration - Official Tailwind UI Components - Brave
+[BK[TAB]
+[20:03:56]  ▸ keylogger - Antigravity - keylog.txt (Working Tree) (keylog.txt)
+ok analyse the output file , tell me what you think
+
+
+────────────────────────────────────────────────────────────────────────
+  SESSION END   : 2026-03-30 20:04:08
+  Duration      : 00:02:43
+────────────────────────────────────────────────────────────────────────
+
