@@ -1,0 +1,2 @@
+pynput
+distro       # optional – nicer Linux distro name detection
